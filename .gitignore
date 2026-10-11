@@ -1,0 +1,4 @@
+appwatch
+appwatch.log
+*.env
+.env
